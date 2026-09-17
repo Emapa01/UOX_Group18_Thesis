@@ -8,7 +8,7 @@ This repository contains the Jupyter Notebook (`.ipynb`) and all associated data
 
 Download or clone this repository to your local machine:
 
-   `git clone <[your-repository-url](https://github.com/Emapa01/UOX_Group18_Thesis)>`
+   `git clone https://github.com/Emapa01/UOX_Group18_Thesis`
 
    `cd <your-repository-folder>`
 
